@@ -147,7 +147,7 @@ class _Example1State extends State<Example1> with TickerProviderStateMixin {
         ),
         Positioned(
           bottom: 0,
-          child: RaisedButton(
+          child: ElevatedButton(
             onPressed: () {
               //createAnim();
               anim.start();
